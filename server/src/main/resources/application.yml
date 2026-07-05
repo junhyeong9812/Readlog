@@ -1,0 +1,19 @@
+server:
+  # T2는 로컬·LAN 개발만 — 기본은 루프백 바인딩(외부 노출은 T4 범위)
+  address: 127.0.0.1
+  port: 12000
+
+spring:
+  datasource:
+    # compose.dev.yml(PG16, 55432)과 정합. 운영/CI는 환경변수로 override.
+    url: ${READLOG_DB_URL:jdbc:postgresql://localhost:55432/readlog}
+    username: ${READLOG_DB_USER:readlog}
+    password: ${READLOG_DB_PASSWORD:readlog}
+  jpa:
+    hibernate:
+      # 스키마 정본은 Flyway V1 — JPA는 매핑 대조만 한다.
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration

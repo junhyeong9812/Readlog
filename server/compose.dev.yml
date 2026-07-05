@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: readlog-dev-pg
+    environment:
+      POSTGRES_DB: readlog
+      POSTGRES_USER: readlog
+      POSTGRES_PASSWORD: readlog
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - readlog-pgdata:/var/lib/postgresql/data
+
+volumes:
+  readlog-pgdata:

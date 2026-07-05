@@ -1,0 +1,26 @@
+# build
+server/build/
+server/.gradle/
+*.class
+# android app (app-android/) 부산물
+app-android/build/
+app-android/**/build/
+app-android/.gradle/
+app-android/.kotlin/
+app-android/local.properties
+*.keystore
+*.jks
+# secrets
+.env
+*.pem
+# ide
+.idea/
+*.iml
+# hook state (세션 산물)
+**/.claude/lazymode/
+# deploy key 등 (커밋 금지)
+secrets/
+
+# 공개 리포 제외(내부 문서·배포 운영)
+docs/
+deploy/

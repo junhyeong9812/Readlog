@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- release 기본: cleartext 금지(HTTPS 강제 — C-5). debug 는 src/debug 오버라이드가 허용. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

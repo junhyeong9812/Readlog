@@ -1,0 +1,12 @@
+# 빌드 컨텍스트 최소화 — 캐시·산출물·시크릿 제외.
+build/
+.gradle/
+.kotlin/
+*.jar
+# 시크릿·env 는 이미지에 절대 들이지 않는다(런타임 마운트/주입).
+.env
+.env.*
+!.env.prod.example
+# 개발 전용
+compose.dev.yml
+.claude/

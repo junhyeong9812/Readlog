@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- debug 전용 오버라이드: LAN 개발 서버(http)를 위해 cleartext 허용. release 에는 병합되지 않는다. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

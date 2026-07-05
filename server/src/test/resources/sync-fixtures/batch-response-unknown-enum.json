@@ -1,0 +1,14 @@
+{
+  "results": [
+    {
+      "clientUuid": "11111111-1111-1111-1111-111111111111",
+      "result": "OK"
+    },
+    {
+      "clientUuid": "44444444-4444-4444-4444-444444444444",
+      "result": "TEAPOT_BREWING",
+      "code": "SOME_FUTURE_CODE",
+      "serverNote": "이 필드는 클라가 모르는 미래 필드 — ignoreUnknownKeys 로 무시돼야 한다"
+    }
+  ]
+}

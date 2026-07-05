@@ -1,0 +1,72 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "clientUuid": "11111111-1111-1111-1111-111111111111",
+      "title": "동기화책",
+      "author": null,
+      "syncSeq": 101,
+      "clientUpdatedAt": "2030-01-01T00:00:10+09:00"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 10,
+      "clientUuid": "22222222-2222-2222-2222-222222222222",
+      "bookClientUuid": "11111111-1111-1111-1111-111111111111",
+      "parentClientUuid": null,
+      "position": 0,
+      "title": "부모장",
+      "syncSeq": 102,
+      "clientUpdatedAt": "2030-01-01T00:00:11+09:00"
+    },
+    {
+      "id": 11,
+      "clientUuid": "2a2a2a2a-2a2a-2a2a-2a2a-2a2a2a2a2a2a",
+      "bookClientUuid": "11111111-1111-1111-1111-111111111111",
+      "parentClientUuid": "22222222-2222-2222-2222-222222222222",
+      "position": 0,
+      "title": "자식장",
+      "syncSeq": 103,
+      "clientUpdatedAt": "2030-01-01T00:00:12+09:00"
+    }
+  ],
+  "fragments": [
+    {
+      "id": 20,
+      "clientUuid": "33333333-3333-3333-3333-333333333333",
+      "chapterClientUuid": "22222222-2222-2222-2222-222222222222",
+      "location": "p.1",
+      "kind": "FEELING",
+      "memo": "살아있는 조각",
+      "deletedAt": null,
+      "syncSeq": 104,
+      "clientUpdatedAt": "2030-01-01T00:00:13+09:00"
+    },
+    {
+      "id": 21,
+      "clientUuid": "3d3d3d3d-3d3d-3d3d-3d3d-3d3d3d3d3d3d",
+      "chapterClientUuid": "22222222-2222-2222-2222-222222222222",
+      "location": null,
+      "kind": "SENSE",
+      "memo": "삭제된 조각",
+      "deletedAt": "2030-01-01T00:00:20+09:00",
+      "syncSeq": 105,
+      "clientUpdatedAt": "2030-01-01T00:00:14+09:00"
+    }
+  ],
+  "entries": [
+    {
+      "id": 30,
+      "clientUuid": "44444444-4444-4444-4444-444444444444",
+      "chapterClientUuid": "22222222-2222-2222-2222-222222222222",
+      "summary": "요약",
+      "refined": null,
+      "oneLine": "완성한줄",
+      "completedAt": "2030-01-01T00:00:15+09:00",
+      "syncSeq": 106,
+      "clientUpdatedAt": "2030-01-01T00:00:16+09:00"
+    }
+  ],
+  "maxSeq": 106
+}

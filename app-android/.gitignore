@@ -1,0 +1,18 @@
+# Gradle / build 부산물
+.gradle/
+build/
+**/build/
+.kotlin/
+
+# 로컬 환경 (SDK 경로 + release 서명 자격 — 커밋 금지)
+local.properties
+
+# 서명 키 (secrets/ 에 보관 — 실수 방지용 이중 차단)
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.iml
+captures/
+.cxx/
